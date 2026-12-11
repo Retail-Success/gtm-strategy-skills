@@ -94,6 +94,14 @@
 | On Rallyware: *"I don't know enough about Rallyware ... technically it's possible"* | Chandan answered his own question optimistically. **The coexistence pitch in `12-battlecard-rallyware.md` was not used** |
 | "US only today; international hopefully Q2 next year, loose; Canada may come quicker" | Accepted, but a structural problem for this account. ⚠ The date conflicts with `my-gtm-context.md` §2 (US-only, international deferred, no date) |
 
+### Sam's feedback on the pitch (2026-12-11)
+
+🔴 **The demo went into features without first saying what Wayroo is for.** Autumn opened on the dashboard widgets. Before any feature she needed to give the value prop at a high level: **Wayroo is the Square of direct selling.** Reps use too many apps just to sell. They manage their own inventory, by hand in Square or in a spreadsheet. They check stock in the back office, record their own sales, and juggle between apps. Wayroo solves all of that in one app, connected to the back office.
+
+**Why it mattered on this call:** the executive's three doubts all came late: *"grade 7 vs. university skill"*, *"too many apps?"*, and *"what will I still need the back office for?"* Each is answered by that opening. Without it, Wayroo read as one more app with a long feature list.
+
+**Recorded in:** `outputs/12-sales-call-script-land-and-expand.md` §1b (talk-track) and `outputs/07-demo-script.md` (home-office demo). Second time Sam has used this line (LivePURE, 2026-11-19); now adopted.
+
 ---
 
 ## Blockers
@@ -143,6 +151,7 @@ Gaps raised (Team OS summary has the full list): push segmentation by rank and g
 ### What does this tell us about the sales motion?
 - **DMU:** one economic buyer (Chandan) with an ops/admin influencer (Flor) and two CS end users (Catherine, Taylor) who check that their reporting and volume models survive. The CS questions were answered well; the admin's scale questions were not.
 - **Objections to prepare for installed-base accounts:** adoption skill (*"grade 7 vs university"*), app fatigue, and the rep-as-merchant liability. Answer the first with numbers (Paparazzi MAU and GMV, JE's 28% launch weekend), the second with the Rallyware coexistence pitch, and the third with the returns/refunds story and the dropship route (corporate is merchant of record).
+- **Purpose before features (Sam, 2026-12-11):** open every installed-base demo with what Wayroo is for ("the Square of direct selling": one app instead of many, inventory not kept by hand, sales not recorded by hand), then show features as answers. This call skipped it.
 - **Over-commitment risk:** two roadmap claims (international "Q2 next year", push segmentation "on our roadmap") were made live without a source. Same pattern as the improvised price ladder (Sciteria, LivePURE). Put a written roadmap-claims sheet in sellers' hands.
 - **Forcing function:** none stated. The internal dropship discussion at Superpatch is the nearest thing; find its timing.
 

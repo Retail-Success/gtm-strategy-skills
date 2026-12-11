@@ -86,6 +86,8 @@
 
 **Different audience, different order. 🔴 Never open with Tap-to-Pay** — it implies "complete ProPay onboarding," which converts a free ask into a project.
 
+🔴 **Purpose before any screen (Sam, 2026-12-11).** The first thing said is what Wayroo is for: *"Wayroo is the Square of direct selling. Reps use too many apps just to sell: inventory by hand in Square or a spreadsheet, stock checks in the back office, recording their own sales, juggling apps. Wayroo puts it in one app, connected to your back office."* Full talk-track: [`12-sales-call-script-land-and-expand.md`](12-sales-call-script-land-and-expand.md) §1b.
+
 | Time | Beat |
 |---|---|
 | **0:00–0:30** | *"Your reps are spending $60–100 a month on tools you can't see."* |

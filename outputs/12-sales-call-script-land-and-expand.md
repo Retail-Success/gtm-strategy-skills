@@ -64,6 +64,18 @@
 
 ---
 
+# 1b · Say what Wayroo is for, before any feature (1 min)
+
+> 🔴 **Sam's rule (2026-12-11, feedback on the Superpatch demo): no feature, widget or screen until the room has heard what Wayroo is for.** On that call the demo went straight into the dashboard, and the executive's later doubts (*"grade 7 skill vs. university skill"*, *"too many apps?"*) were questions the purpose would have answered first.
+
+> *"**Wayroo is the Square of direct selling.** Think about what your reps do today just to make a sale. They use too many apps. They manage their own inventory, by hand in Square or in a spreadsheet. They check stock in the back office, record their own sales, and juggle between apps all day. **Wayroo puts all of that in one app, connected to your back office.**"*
+
+**Then** go to the features below, each one as the answer to a line in that list.
+
+⚠️ **"Square of direct selling" is the category, not a price claim.** On rates, still concede parity (*"roughly the same rate, and it does what Square can't"*, `06-persona-motion-messaging-map.md`). The win is the connection: Square doesn't know her wholesale order, doesn't fill her inventory, and doesn't put her customer into your system.
+
+---
+
 # 2 · What their reps are getting (5–8 min)
 
 **Lead with the persona that matches their field.** Ask if you don't know:
