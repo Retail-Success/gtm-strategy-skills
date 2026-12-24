@@ -1,3 +1,5 @@
+> Company working files have moved to a private repository. This public copy keeps only the original, generic skills.
+
 # GTM Strategist Skills
 
 **Your AI go-to-market co-pilot.** 12 skills that walk you through the complete GTM Strategist methodology by Maja Voje — from first strategy session to scaling your sales engine.
@@ -166,98 +168,6 @@ Phase 1-3: UNDERSTAND          Phase 4-6: BUILD              Phase 7-9: LAUNCH
 Each phase builds on the previous. Your competitor analysis feeds into positioning. Your positioning feeds into your pitch deck. Your pitch deck feeds into your sales process. **Nothing exists in isolation.**
 
 All outputs are saved in the `outputs/` folder so later skills can reference earlier work automatically.
-
----
-
-## Sales Utility Skills + Prospect Intelligence Loop
-
-Beyond the 12-phase methodology, two utility skills run in parallel — invoked anytime your sales team is on a call or needs outreach support:
-
-| Skill | What It Does |
-|-------|-------------|
-| `sdr-agent` | Day-to-day SDR support — account research, personalized outreach, call prep, objection handling, post-call CRM notes, follow-up emails |
-| `analyzing-call-transcripts` | Post-call intelligence capture — extracts pains by persona (with verbatim quotes), feature resonance, blockers, and GTM signal mapping. Invoke after every demo or discovery call. |
-
-### How Prospect Intelligence Flows Back Into GTM
-
-Every sales call produces structured evidence that feeds back into the canonical GTM context. Four layers, each referencing the others:
-
-```
-  Call transcript / notes
-            │
-            ▼
-  prospects/[company-slug].md         ← account-level intelligence
-            │                            (pains, feature resonance,
-            │                            blockers, key quotes, DMU)
-            ▼
-  prospects/_index.md                 ← cross-account pattern table
-            │                            (signals confirmed across
-            │                            multiple accounts)
-            ▼
-  outputs/02-*-icp-intelligence.md    ← segment-level working hypotheses
-            │   +                        (DMU, positioning variant,
-            │   outputs/02-*-qualification-questions.md   assumption map)
-            │                          ← operational assets
-            ▼                            (intake templates, discovery scripts)
-  my-gtm-context.md                   ← canonical durable insights
-                                         (pain inventory, value props,
-                                         ICP definitions, SWOT, pricing)
-```
-
-**Why this layering matters:** When a feature resonates across two accounts, it gets elevated from a prospect-file note (account-level) to a key pattern in the index (cross-account) to a named value prop in `my-gtm-context.md` (canonical). From there, every downstream skill — positioning, messaging, sales deck, battlecards, outbound campaigns — picks it up automatically the next time they run.
-
-The 12-phase methodology is the **build path**. The prospect intelligence loop is how the build stays **calibrated against real customer evidence** instead of drifting into theory.
-
-**To invoke:**
-- *"Help me prep for my call with [account]"* — runs `sdr-agent`
-- *"Analyze this transcript"* (paste it) — runs `analyzing-call-transcripts`
-- *"What patterns are we seeing across our prospects?"* — reads `prospects/_index.md` directly
-
----
-
-## Existing Clients with Active Motion — the `accounts/` Folder
-
-`prospects/` covers **net-new acquisition**. But existing clients can also have an active strategic motion that doesn't fit there: a Wayroo-sell into a Revolution client, a churn-risk retention play, a partnership catalyst role, an expansion into a new geography. Those live in `accounts/`.
-
-### Why the distinction matters
-
-Treating an existing client as a "prospect" misframes the work. The sales motion, available levers, stakeholder dynamics, and risks are different — these accounts already have contracts, incumbent products, account history, support relationships, and switching costs to navigate. Mixing the two folders leaks the wrong framing into how the team approaches the account.
-
-| Folder | What it holds | Typical motion |
-|---|---|---|
-| `prospects/` | Companies with no existing ByDesign commercial relationship | Cold/early-stage acquisition — sourced by `sdr-agent`, intelligence captured by `analyzing-call-transcripts` |
-| `accounts/` | Existing ByDesign clients with active Wayroo-sell, retention, expansion, or partnership-catalyst motion | Retention, expansion, repositioning, multi-product cross-sell |
-
-### When to create an `accounts/[slug].md` file
-
-Create one when an existing client has any of:
-- An active Wayroo-sell motion (we want them to adopt Wayroo)
-- Churn risk requiring a retention play
-- A partnership catalyst role (the account is the forcing function behind a vendor partnership — e.g., Bravenly ↔ Aice)
-- An expansion opportunity beyond their current product footprint (Freedom → Wayroo, Revolution → Wayroo migration, Canada/international expansion via ProPay, etc.)
-- A strategic risk (using a competitor's product alongside ours, building integrations to displace our surface area)
-
-Routine renewals with no expansion or risk **do not** need an `accounts/` file — account management lives in the CRM.
-
-### Document structure
-
-Each `accounts/[slug].md` should cover: status snapshot · relationship map (DMU + ByDesign owners) · current ByDesign footprint (paid, refused, worked around) · strategic situation · Wayroo opportunity sizing · the play (including vendor-partnership or roadmap dependencies) · 90-day plan · risks · success metrics.
-
-The template lives in [accounts/_index.md](accounts/_index.md). The first reference implementation is [accounts/bravenly.md](accounts/bravenly.md).
-
-### Diagnostic test
-
-Before placing a company file, ask: **Does ByDesign have an existing commercial relationship with them?**
-
-- **Yes** → `accounts/`
-- **No** → `prospects/`
-- **Former client, now being re-prospected** → `accounts/` with a "former client, re-engagement" status header (relationship history matters more than current contract state)
-
-### How `accounts/` interacts with `outputs/`
-
-`outputs/` files (partnership program, sales deck, outbound campaign, etc.) should **point to** the `accounts/` file rather than duplicating account-specific tactical detail. Example: the Aice partnership v01 in [outputs/12-partnership-program.md](outputs/12-partnership-program.md) names Bravenly as the catalyst account and links to [accounts/bravenly.md](accounts/bravenly.md) — the full account strategy lives there, not in the partnership program file.
-
-This keeps strategic GTM docs stable while account-specific tactics evolve at their own cadence.
 
 ---
 
